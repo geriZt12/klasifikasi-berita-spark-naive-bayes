@@ -1,0 +1,41 @@
+# Dataset dan arsip data
+*.jsonl
+*.csv
+*.zip
+data_praprocessing/
+detik_news_cleaned.jsonl
+detik_news_dropped.csv
+
+# Output Spark, model, dan prediksi
+model_detik_nb/
+prediksi_detik_nb/
+analisis_distribusi_kategori/
+analisis_tren_bulanan/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Log eksekusi
+*.log
+*_output.txt
+mllib_output.txt
+demo_output.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Kredensial dan konfigurasi lokal
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Berkas sistem dan editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
